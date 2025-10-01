@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AnimatedBackground from '../components/AnimatedBackground.tsx';
+import Hero from '../components/Hero.tsx';
+---
+
+<BaseLayout title="Duy Huynh — Portfolio">
+	<AnimatedBackground client:only="react" />
+	<main class="container-responsive py-16">
+		<Hero client:only="react" />
+	</main>
+</BaseLayout>
