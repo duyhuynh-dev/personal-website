@@ -1,21 +1,41 @@
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
+---
 <BaseLayout title="Projects — Duy Huynh">
-  <main class="container-responsive py-16">
+  <main class="container-responsive py-16 min-h-screen">
     <h1 class="text-4xl font-bold">Projects</h1>
-    <ul class="mt-6 space-y-4">
-      <li>
-        <a class="underline text-primary-900 hover:text-primary-700" href="#" target="_blank" rel="noreferrer">DealFlow — placeholder link</a>
-        <p class="text-sm text-primary-900/80">React, Python, FastAPI, NLP, D3.js, PostgreSQL</p>
-      </li>
-      <li>
-        <a class="underline text-primary-900 hover:text-primary-700" href="#" target="_blank" rel="noreferrer">Car Detector — placeholder link</a>
-        <p class="text-sm text-primary-900/80">Python, FastAPI, React, MongoDB, ML (ViT)</p>
-      </li>
-      <li>
-        <a class="underline text-primary-900 hover:text-primary-700" href="#" target="_blank" rel="noreferrer">LuxeTravel — placeholder link</a>
-        <p class="text-sm text-primary-900/80">MERN, OpenAI, Stripe, Docker, JWT, WebSockets</p>
-      </li>
-    </ul>
+    
+    <div class="mt-12 space-y-12 max-w-4xl">
+      <article class="border-l-4 border-primary-500 pl-6">
+        <h2 class="text-2xl font-bold">
+          <a class="hover:text-primary-700" href="#" target="_blank" rel="noreferrer">DealFlow</a>
+        </h2>
+        <p class="mt-2 text-sm text-primary-900/80">React, Python, FastAPI, NLP, D3.js, PostgreSQL</p>
+        <p class="mt-4 text-lg">
+          Automated investment analysis tool that reduced research time by 90%. Built a full-stack analytics platform processing unstructured data from 15+ sources.
+        </p>
+      </article>
+
+      <article class="border-l-4 border-primary-500 pl-6">
+        <h2 class="text-2xl font-bold">
+          <a class="hover:text-primary-700" href="#" target="_blank" rel="noreferrer">Car Detector</a>
+        </h2>
+        <p class="mt-2 text-sm text-primary-900/80">Python, FastAPI, React, MongoDB, ML (ViT)</p>
+        <p class="mt-4 text-lg">
+          Image classification system using Vision Transformer model, achieving 85% accuracy. Real-time prediction pipeline under 500ms with RESTful API endpoints.
+        </p>
+      </article>
+
+      <article class="border-l-4 border-primary-500 pl-6 mb-20">
+        <h2 class="text-2xl font-bold">
+          <a class="hover:text-primary-700" href="#" target="_blank" rel="noreferrer">LuxeTravel</a>
+        </h2>
+        <p class="mt-2 text-sm text-primary-900/80">MERN, OpenAI, Stripe, Docker, JWT, WebSockets</p>
+        <p class="mt-4 text-lg">
+          Full-stack travel platform with 25+ RESTful endpoints, AI-powered concierge chatbot (800ms avg response), and real-time itinerary management for 1000+ destinations.
+        </p>
+      </article>
+    </div>
   </main>
 </BaseLayout>
 

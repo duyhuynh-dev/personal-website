@@ -2,30 +2,51 @@
 @import "@fontsource/playfair-display/400.css";
 @import "@fontsource/playfair-display/700.css";
 
+@variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-serif: "Playfair Display", ui-serif, Georgia, Cambria,
     "Times New Roman", Times, serif;
 
-  /* Blue brand palette from Coolors: https://coolors.co/palette/03045e-023e8a-0077b6-0096c7-00b4d8-48cae4-90e0ef-ade8f4-caf0f8 */
-  --color-primary-950: #03045e;
-  --color-primary-900: #023e8a;
-  --color-primary-800: #0077b6;
-  --color-primary-700: #0096c7;
-  --color-primary-600: #00b4d8;
-  --color-primary-500: #48cae4;
-  --color-primary-300: #90e0ef;
-  --color-primary-200: #ade8f4;
-  --color-primary-100: #caf0f8;
+  /* Blue and yellow palette from Coolors: https://coolors.co/palette/00296b-003f88-00509d-fdc500-ffd500 */
+  --color-primary-950: #00296b;
+  --color-primary-900: #003f88;
+  --color-primary-800: #00509d;
+  --color-primary-700: #0066cc;
+  --color-primary-600: #007bff;
+  --color-primary-500: #fdc500;
+  --color-primary-400: #ffd500;
+  --color-primary-300: #ffe066;
+  --color-primary-200: #fff0b3;
+  --color-primary-100: #fffae6;
 }
 
 :root {
   color-scheme: light dark;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body {
   font-family: var(--font-serif);
   min-height: 100%;
+  overflow-x: hidden;
+}
+
+.snap-container {
+  height: calc(100vh - 3.5rem);
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 3.5rem;
+}
+
+section,
+footer {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal; /* Changed from 'always' to 'normal' for faster scrolling */
 }
 
 /* Utility tokens */

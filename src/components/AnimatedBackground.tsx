@@ -26,14 +26,14 @@ export default function AnimatedBackground() {
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
       <motion.div
         style={{ x, y }}
-        className="absolute left-1/2 top-1/2 h-[60vmax] w-[60vmax] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-300/40 blur-3xl"
+        className="absolute left-1/2 top-1/2 h-[60vmax] w-[60vmax] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-900/20 blur-3xl"
       />
       <motion.div
         style={{
           x: useTransform(x, (v) => v * -1),
           y: useTransform(y, (v) => v * -1),
         }}
-        className="absolute left-1/3 top-2/3 h-[50vmax] w-[50vmax] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-500/30 blur-3xl"
+        className="absolute left-1/3 top-2/3 h-[50vmax] w-[50vmax] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-500/20 blur-3xl"
       />
     </div>
   );

@@ -1,15 +1,52 @@
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
+---
 <BaseLayout title="Skills — Duy Huynh">
-  <main class="container-responsive py-16">
+  <main class="container-responsive py-16 min-h-screen">
     <h1 class="text-4xl font-bold">Skills</h1>
-    <div class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3">
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">React</span>
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">Astro</span>
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">TypeScript</span>
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">Tailwind</span>
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">Node.js</span>
-      <span class="px-3 py-2 rounded-md bg-primary-200/60">FastAPI</span>
-    </div>
+    
+    <section class="mt-12 max-w-4xl">
+      <h2 class="text-2xl font-bold">Frontend</h2>
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">React</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Astro</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">TypeScript</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Tailwind</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Next.js</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">D3.js</span>
+      </div>
+    </section>
+
+    <section class="mt-12 max-w-4xl">
+      <h2 class="text-2xl font-bold">Backend</h2>
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Node.js</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">FastAPI</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Python</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">MongoDB</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">PostgreSQL</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Express</span>
+      </div>
+    </section>
+
+    <section class="mt-12 max-w-4xl">
+      <h2 class="text-2xl font-bold">Tools & Other</h2>
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Docker</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Git</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">OpenAI</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Machine Learning</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">NLP</span>
+        <span class="px-3 py-2 rounded-md bg-primary-200/60">Web Scraping</span>
+      </div>
+    </section>
+
+    <section class="mt-12 max-w-4xl mb-20">
+      <h2 class="text-2xl font-bold">Currently Learning</h2>
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+        <span class="px-3 py-2 rounded-md bg-primary-300/40 border border-primary-500/30">[Add new skills]</span>
+      </div>
+    </section>
   </main>
 </BaseLayout>
 

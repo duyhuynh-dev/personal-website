@@ -2,18 +2,62 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-const { title = 'Duy Huynh' } = Astro.props;
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  url?: string;
+}
+
+const { 
+  title = 'Duy Huynh — Software Developer & Student', 
+  description = 'Portfolio of Duy Huynh - Passionate about software development, fintech applications, and entrepreneurship. Currently studying at Wesleyan University.',
+  image = '/images/og-image.jpg',
+  url = 'https://duyhuynh.dev'
+} = Astro.props;
 ---
-<html lang="en" class="bg-primary-100 text-primary-950">
+<html lang="en" class="bg-primary-100 text-primary-950 dark:bg-gray-950 dark:text-primary-100">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!-- Primary Meta Tags -->
     <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta name="author" content="Duy Huynh" />
+    <meta name="keywords" content="Duy Huynh, software developer, portfolio, Wesleyan University, fintech, web development, React, Astro" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={url} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#00296b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
   </head>
   <body class="min-h-screen">
     <Header />
-    <slot />
-    <Footer />
+    <main class="snap-container">
+      <slot />
+      <Footer />
+    </main>
   </body>
 </html>
 

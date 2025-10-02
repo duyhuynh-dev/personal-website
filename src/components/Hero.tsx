@@ -22,9 +22,9 @@ export default function Hero() {
       </motion.p>
       <div className="mt-10 flex gap-4 text-primary-900">
         {[
-          { href: "/about", label: "About" },
-          { href: "/projects", label: "Projects" },
-          { href: "/skills", label: "Skills" },
+          { href: "#about", label: "About" },
+          { href: "#projects", label: "Projects" },
+          { href: "#skills", label: "Skills" },
         ].map((l) => (
           <motion.a
             key={l.href}
