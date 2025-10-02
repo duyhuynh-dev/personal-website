@@ -88,41 +88,45 @@ import AnimatedTimelineLine from '../components/AnimatedTimelineLine.tsx';
 	</section>
 
 	<!-- Projects Section -->
-	<section id="projects" class="min-h-screen py-16">
-		<ParallaxSection client:only="react" speed={0.1} className="w-full">
-			<div class="w-full pl-20 pr-4 md:pl-28 md:pr-8 lg:pl-36 lg:pr-12">
-				<ScrollReveal client:only="react">
-					<h2 class="text-[2.875rem] font-bold">Projects</h2>
-				</ScrollReveal>
-				
-				<div class="mt-12 flex flex-col gap-8 max-w-4xl">
+	<section id="projects" class="min-h-screen py-16 bg-white/50 dark:bg-gray-900/50 backdrop-blur">
+		<div class="w-full pl-20 pr-4 md:pl-28 md:pr-8 lg:pl-36 lg:pr-12">
+			<ScrollReveal client:only="react">
+				<h2 class="text-[2.875rem] font-bold">Projects</h2>
+			</ScrollReveal>
+			
+			<div class="mt-12 flex flex-col gap-8 max-w-4xl">
+				<ScrollReveal client:only="react" delay={0.1}>
 					<ProjectCard
 						client:only="react"
 						title="DealFlow"
 						tech="React, Python, FastAPI, NLP, D3.js, PostgreSQL"
 						description="Automated investment analysis tool that reduced research time by 90%. Built a full-stack analytics platform processing unstructured data from 15+ sources."
 						link="#"
-						delay={0.1}
+						delay={0}
 					/>
+				</ScrollReveal>
+				<ScrollReveal client:only="react" delay={0.15}>
 					<ProjectCard
 						client:only="react"
 						title="Car Detector"
 						tech="Python, FastAPI, React, MongoDB, ML (ViT)"
 						description="Image classification system using Vision Transformer model, achieving 85% accuracy. Real-time prediction pipeline under 500ms with RESTful API endpoints."
 						link="#"
-						delay={0.2}
+						delay={0}
 					/>
+				</ScrollReveal>
+				<ScrollReveal client:only="react" delay={0.2}>
 					<ProjectCard
 						client:only="react"
 						title="LuxeTravel"
 						tech="MERN, OpenAI, Stripe, Docker, JWT, WebSockets"
 						description="Full-stack travel platform with 25+ RESTful endpoints, AI-powered concierge chatbot (800ms avg response), and real-time itinerary management for 1000+ destinations."
 						link="#"
-						delay={0.3}
+						delay={0}
 					/>
-				</div>
+				</ScrollReveal>
 			</div>
-		</ParallaxSection>
+		</div>
 	</section>
 
 </BaseLayout>
