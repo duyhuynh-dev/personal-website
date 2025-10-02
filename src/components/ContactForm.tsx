@@ -126,7 +126,7 @@ export default function ContactForm() {
             </svg>
           </a>
           <a
-            href="https://www.linkedin.com/in/"
+            href="https://www.linkedin.com/in/duyhuynh1101/"
             className="p-2 rounded-md bg-primary-200/60 dark:bg-primary-800/60 hover:bg-primary-300/80 dark:hover:bg-primary-700/80 hover:scale-110 transition-all"
             target="_blank"
             rel="noreferrer"
@@ -137,7 +137,7 @@ export default function ContactForm() {
             </svg>
           </a>
           <a
-            href="https://instagram.com/"
+            href="https://www.instagram.com/_duyhnb_/"
             className="p-2 rounded-md bg-primary-200/60 dark:bg-primary-800/60 hover:bg-primary-300/80 dark:hover:bg-primary-700/80 hover:scale-110 transition-all"
             target="_blank"
             rel="noreferrer"
