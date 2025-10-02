@@ -13,9 +13,7 @@ import AnimatedTimelineLine from '../components/AnimatedTimelineLine.tsx';
 
 <BaseLayout title="Duy Huynh — Portfolio">
 	<ThemeToggle client:load />
-	<ThreeBackground client:only="react" />
 	<AnimatedBackground client:only="react" />
-	<FloatingShapes client:only="react" />
 	
 	<!-- Hero Section -->
 	<section id="home" class="min-h-screen flex items-center justify-center">
@@ -90,7 +88,7 @@ import AnimatedTimelineLine from '../components/AnimatedTimelineLine.tsx';
 
 	<!-- Projects Section -->
 	<section id="projects" class="min-h-screen py-16">
-		<ParallaxSection client:only="react" speed={0.3} className="w-full">
+		<ParallaxSection client:only="react" speed={0.1} className="w-full">
 			<div class="w-full pl-20 pr-4 md:pl-28 md:pr-8 lg:pl-36 lg:pr-12">
 				<ScrollReveal client:only="react">
 					<h2 class="text-[2.875rem] font-bold">Projects</h2>
